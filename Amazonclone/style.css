@@ -1,0 +1,516 @@
+ *{
+    padding: 0;
+    margin: 0;
+    border: border-box;
+   font-family: Arial, Helvetica, sans-serif;
+
+ }
+
+ .navbar{
+    display: flex;
+   justify-content: space-evenly;
+    align-items: center;
+    background-color: #0f1111;
+    height: 60px;
+    color: white;
+
+ }
+
+ .nav-logo{
+    width: 100px;
+    height: 50px;
+    margin-left: 5px;
+    
+ }
+
+ .logo{
+    height: 50px;
+    width: 100%;
+    background-image: url(amzon.jpeg);
+    background-size: cover;
+ }
+ 
+ .border{
+    border: 2px solid transparent;
+ }
+
+ .border:hover{
+    border: 2px solid white;
+ }
+
+/** box2**/
+.address{
+   font-size: 0.8em;
+   margin: 0px;
+}
+
+.Location{
+   font-size: 0.9em;
+   font-weight: bold;
+   margin: 0px;
+
+}
+ 
+ /** box3 **/
+ 
+ .nav-search{
+    display: flex;
+    width: 620px;
+    height: 40px;
+    
+ }
+
+ .nav-search:hover{
+    border: 3px solid rgb(255, 183, 0);
+    border-radius: 7px;
+ }
+
+ .search-input{
+   
+    border: none;
+    width: 100%;
+    border-top-right-radius: 5px;
+    border-bottom-right-radius: 5px;
+    font-size: 1em;
+ }
+
+ .search-select{
+    border: none;
+    width: 8%;
+    background-color: rgba(240, 255, 255, 0.89);
+    border-bottom-left-radius: 5px;
+    border-top-left-radius: 5px;
+    font-size: 1em;
+ }
+ 
+.nav-found{
+    background-color: rgb(255, 179, 0);
+
+}
+
+
+ .country{
+    height: 40px;
+    display: flex;
+    align-items: center;
+ }
+
+ .flag{
+    height: 40px;
+    background-color: #0f1111;
+    color: white;
+ }
+
+  
+ .signin{
+       font-size: 0.8em;
+        margin: 0;
+    padding: 0;
+ }
+
+ .account{
+    font-size: 0.9em;
+    font-weight: bolder;
+     margin: 0px;
+     
+
+ }
+
+ .first{
+   margin: 0;
+   font-size: 0.8em;
+ }
+ .second{
+   margin:0;
+   font-weight: bolder;
+   font-size: 0.9em;
+ }
+
+
+ /** Panel **/
+
+ .panel{
+    height: 40px;
+    background-color: #222f3d;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    color: white;
+ }
+
+ .one{
+    display: flex;
+    align-items: center;
+    height: 35px;
+ }
+
+ .two{
+    height: 35px;
+    display: flex;
+    align-items: center;
+ }
+
+ .three{
+    height: 35px;
+    display: flex;
+    align-items: center;
+ }
+
+ .four{
+    height: 35px;
+    display: flex;
+    align-items: center;
+ }
+
+ .five{
+    height: 35px;
+    display: flex;
+    align-items: center;
+ }
+
+ .six{
+    height: 35px;
+    display: flex;
+    align-items: center;
+}
+
+.seven{
+height: 35px;
+ display: flex;
+    align-items: center;
+}
+
+.eight{
+    height: 35px;
+    display: flex;
+    align-items: center;
+}
+
+.nine{
+   height: 35px;
+   display: flex;
+    align-items: center;
+}
+
+.ten{
+   height: 35px;
+   display: flex;
+    align-items: center;
+}
+
+.eleven{
+    height: 35px;
+    display: flex;
+    align-items: center;
+}
+.twelve{
+     display: flex;
+    align-items: center;
+    height: 35px;
+      
+}
+
+/** herosection **/
+
+.hero-section{
+    background-image: url(heropic.jpg);
+    height: 300px;
+    background-size: cover;
+}
+
+.shop-section{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+    background-color: rgb(235, 228, 228)
+} 
+
+p{
+    text-align:left;
+    margin-top: 20px;
+ }
+
+ .box1{
+    width: 310px;
+    height: 380px;
+    background-color: white;
+    margin-bottom: 30px;
+    text-align: center;
+    margin: 10px;
+    padding: 10px;
+
+ }
+ 
+
+.box1-image{
+    background-image: url( appliance.png);
+    height: 280px;
+    width: 310;
+    background-size: cover;
+    margin-top: 20px;
+   
+}
+
+.box2{
+    width: 310px;
+    height: 380px;
+    background-color: white;
+    margin-bottom: 30px;
+    text-align: center;
+    margin: 10px;
+     padding: 10px;
+}
+
+.box2-image{
+    background-image: url( electronics.png);
+    height: 280px;
+    width: 310;
+    background-size: cover;
+    margin-top: 20px;
+}
+
+.box3{
+    width: 310px;
+    height: 380px;
+    background-color: white;
+    margin-bottom: 30px;
+    text-align: center;
+    margin: 10px;
+     padding: 10px;
+}
+
+.box3-image{
+    background-image: url( gadgets.jpg);
+    height: 280px;
+    width: 310;
+    background-size: cover;
+    margin-top: 20px;
+}
+
+.box4{
+    width: 310px;
+    height: 380px;
+    background-color: white;
+    margin-bottom: 30px;
+    text-align: center;
+    margin: 10px;
+     padding: 10px;
+}
+
+.box4-image{
+    background-image: url(badsheets.jpg);
+    height: 280px;
+    width: 310;
+    background-size: cover;
+    margin-top: 20px;
+    margin-top: 20px;
+}
+
+.box5{
+    width: 310px;
+    height: 380px;
+    background-color: white;
+    margin-bottom: 30px;
+    text-align: center;
+    margin: 10px;
+     padding: 10px;
+     
+}
+
+.box5-image{
+    background-image: url(iPhone_16_2.png);
+    height: 280px;
+    width: 310;
+    background-size: cover;
+    margin-top: 20px;
+}
+
+.box6{
+    width: 310px;
+    height: 380px;
+    background-color: white;
+    margin-bottom: 30px;
+    text-align: center;
+    margin: 10px;
+     padding: 10px;
+}
+
+.box6-image{
+    background-image: url(menfashion.jpg);
+    height: 280px;
+    width: 310;
+    background-size: cover;
+    margin-top: 20px;
+}
+
+.box7{
+    width: 310px;
+    height: 380px;
+    background-color: white;
+    margin-bottom: 30px;
+    text-align: center;
+    margin: 10px;
+     padding: 10px;
+}
+
+.box7-image{
+    background-image: url( women.png);
+    height: 280px;
+    width: 310;
+    background-size: cover;
+    margin-top: 20px;
+}
+
+.box8{
+    width: 310px;
+    height: 380px;
+    background-color: white;
+    margin-bottom: 30px;
+    text-align: center;
+    margin: 10px;
+     padding: 10px;
+
+
+}
+
+.box8-image{
+    background-image: url( primemusic.webp);
+    height: 280px;
+    width: 310;
+    background-size: cover;
+    margin-top: 20px;
+}
+
+.productimage{
+      height: 480px;
+     background-color:  rgb(235, 228, 228) ;
+}
+
+.shopsection2{
+  
+   height: 450px;
+   background-color:   white;
+   margin-left: 29px;
+   margin-right: 16px;
+   padding-top: 20px;
+   padding-left: 20px;
+}
+
+.shopsection3{
+    
+   margin: 10px;
+   height: 400px;
+   background-color: white;
+   display: flex;
+   justify-content: space-evenly;
+
+}
+
+.shop1{
+   width: 170px;
+   height: 350px;
+   background-image: url(image1.jpg);
+   background-size: cover;
+   margin: 20px;
+}
+
+.shop2{
+   width: 170px;
+   height: 350px;
+    background-image: url(image2.jpg);
+   background-size: cover;
+   margin: 20px;
+}
+
+.shop3{
+   width: 290px;
+   height: 350px;
+    background-image: url(image3.jpg);
+   background-size: cover;
+   margin: 20px;
+}
+
+.shop4{
+   width: 360px;
+   height: 250px;
+    background-image: url(image4.jpg);
+   background-size: cover;
+   margin: 60px;
+    
+}
+ 
+.footpanel{
+       
+      height: 50px;
+      background-color: #222f3d;
+      color: white;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+       
+      font-size: 0.8em;
+
+   }
+
+   .footpanel2{
+      height: 320px;
+        
+        
+      background-color: #14202f;
+      color: white;
+      display: flex;
+      justify-content: space-evenly;
+   }
+
+   ul a{
+      display: block;
+      margin-top: 20px;
+      font-size: 1em;
+   }
+  
+   ul p{
+      font-size: 1.1em;
+      font-weight: bold;
+   }
+
+   .footpanel3{
+      height: 60px;
+      background-color:#080909;
+      border-top: 0.3px solid white;
+      display: flex;
+      justify-content:center;
+      align-items: center;
+   }
+
+   .logo{
+    height: 50px;
+    width:100px;
+    background-image: url(amzon.jpeg);
+    background-size: cover;
+    
+  
+   }
+   .India{
+      font-size: 1em;
+      margin-left: 30px;
+   }
+
+   .endpanel{
+      height: 100px;
+      background-color: #0f1111;
+      border-top: 0.3px solid white;
+   }
+    
+   .pages{
+      color: white;
+      font-size: 0.8em;
+      text-align: center;
+      padding-top: 25px;
+      padding-bottom: 10px;
+   }
+   .copyright{
+      color: white;
+      font-size: 0.8em;
+      text-align: center;
+   }
+  
